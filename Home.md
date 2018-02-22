@@ -23,7 +23,7 @@ Today I started a classic Coursera course [Machine Learning by Andrew Ng](https:
 2. Linear Regression with One Variable
    * Housing price
    
-   ![Housing price](images/Diagram_lecture_2.png)
+   [[images/Diagram_lecture_2.png]]
    
    * Hypothesis: h<sub>&theta;</sub>(x) = &theta;<sub>0</sub> x + &theta;<sub>1</sub>x
    * Cost function: J(&theta;<sub>0</sub>, &theta;<sub>1</sub>)
